@@ -1,7 +1,7 @@
 
 <x-guest-layout>
     <div class="flex flex-col items-center mb-8">
-        <div class="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 via-pink-500 to-yellow-400 drop-shadow mb-2">Ten-Quiz-App</div>
+        <div class="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 via-pink-500 to-yellow-400 drop-shadow mb-2">Quiz Application</div>
         <div class="text-xl font-semibold text-gray-700 mb-2 tracking-wide">ログイン</div>
     </div>
 

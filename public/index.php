@@ -1,7 +1,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ten-Quiz-app</title>
+  <title>Quiz Application</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 </head>
 <?php

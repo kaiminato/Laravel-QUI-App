@@ -1,13 +1,11 @@
 <?php
 
 /**
- * Laravel - A PHP Framework For Web Artisans
+ * Quiz Application Entry Point
  *
- * @package  Laravel
- * @author   Taylor Otwell <taylor@laravel.com>
+ * @package  QuizApp
+ * @author   Kai Minato <minatodevstar@gmail.com>
  */
-
-// Laravelのpublic/index.phpの内容をコピー
 require_once __DIR__ . '/../vendor/autoload.php';
 
 $app = require_once __DIR__ . '/../bootstrap/app.php';
